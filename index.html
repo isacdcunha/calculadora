@@ -1,104 +1,112 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora Web</title>
+
 </head>
 <body>
-    <h1>Calculadora Web</h1>
 
-    <div class="calculadora">
-        <input type="text" id="visor" disabled>
-        <div class="botoes">
-            <button onclick="limpar()">C</button>
-            <button onclick="apagar()">⌫</button>
-            <button onclick="inserir('/')">÷</button>
-            <button onclick="inserir('*')">x</button>
-            
-            <button onclick="inserir('7')">7</button>
-            <button onclick="inserir('8')">8</button>
-            <button onclick="inserir('9')">9</button>
-            <button onclick="inserir('-')">-</button>
-            
-            <button onclick="inserir('4')">4</button>
-            <button onclick="inserir('5')">5</button>
-            <button onclick="inserir('6')">6</button>
-            <button onclick="inserir('+')">+</button>
+  <h1>Calculadora Web</h1>
 
-            <button onclick="inserir('1')">1</button>
-            <button onclick="inserir('2')">2</button>
-            <button onclick="inserir('3')">3</button>
-            <button class="igual" onclick="calcular()">=</button>
+  <div class="calculadora">
 
-            <button class="zero" onclick="inserir('0')">0</button>
-            <button onclick="inserir('.')">,</button>
-        </div>
+    <input type="text" id="visor" disabled>
+
+    <div class="botoes">
+      <button onclick="limpar()">C</button>
+      <button onclick="apagar()">⌫</button>
+      <button onclick="definirOperacao('/')">÷</button>
+      <button onclick="definirOperacao('*')">×</button>
+
+      <button onclick="inserir('7')">7</button>
+      <button onclick="inserir('8')">8</button>
+      <button onclick="inserir('9')">9</button>
+      <button onclick="definirOperacao('-')">-</button>
+
+      <button onclick="inserir('4')">4</button>
+      <button onclick="inserir('5')">5</button>
+      <button onclick="inserir('6')">6</button>
+      <button onclick="definirOperacao('+')">+</button>
+
+      <button onclick="inserir('1')">1</button>
+      <button onclick="inserir('2')">2</button>
+      <button onclick="inserir('3')">3</button>
+      <button onclick="calcular()" class="igual">=</button>
+
+      <button onclick="inserir('0')" class="zero">0</button>
+      <button onclick="inserir('.')">.</button>
     </div>
 
-    <script src="script.js"></script>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
 
 <style>
-    body{
-        background-color: #f2f2f2;
-        text-align: center;
-        margin: 0;
-        padding: 40px;
-        font-family: Arial, Helvetica, sans-serif;
-    }
+   body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  text-align: center;
+  margin: 0;
+  padding: 40px;
+}
 
-    .calculadora{
-        background-color: black;
-        width: 300px;
-        margin: 0 auto;
-        padding: 20px;
-        border-radius: 15px;
-    }
+h1 {
+  color: #333;
+}
 
-    #visor{
-        width: 100%;
-        height: 50px;
-        font-size: 24px;
-        text-align: right;
-        margin-bottom: 15px;
-        padding: 10px;
-        box-sizing: border-box;
-        border: none;
-        border-radius: 8px;
-        background-color: white;
-    }
+.calculadora {
+  background-color: #222;
+  width: 300px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 15px;
+}
 
-    .botoes{
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 10px;
-    }
+#visor {
+  width: 100%;
+  height: 50px;
+  font-size: 24px;
+  text-align: right;
+  margin-bottom: 15px;
+  padding: 10px;
+  box-sizing: border-box;
+  border: none;
+  border-radius: 8px;
+  background-color: white;
+}
 
-    button{
-        height: 50px;
-        font-size: 20px;
-        border: none;
-        border-radius: 8px;
-        cursor: pointer;
-        background-color: #e0e0e0;
-    }
+.botoes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
 
-    button:hover{
-        background-color: #cfcfcf;
-    }
+button {
+  height: 50px;
+  font-size: 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #e0e0e0;
+}
 
-    .igual{
-        background-color: #4CAF50;
-        color: white;
-        grid-row: span 2;
-        height: 110px;
-    }
+button:hover {
+  background-color: #cfcfcf;
+}
 
-    .zero {
-        grid-column: span 2;
-    }
+.igual {
+  background-color: #4CAF50;
+  color: white;
+  grid-row: span 2;
+  height: 110px;
+}
 
+.zero {
+  grid-column: span 2;
+}
 
 </style>
